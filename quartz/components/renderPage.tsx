@@ -343,6 +343,11 @@ export function renderPage(
     componentData.ctx.argv.serve || !cfg.baseUrl
       ? ""
       : new URL(`https://${cfg.baseUrl}`).pathname.replace(/\/$/, "")
+  const frameComponentData =
+    !componentData.fileData.text && componentData.fileData.dates
+      ? { ...componentData, fileData: { ...componentData.fileData, text: " " } }
+      : componentData
+
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />
@@ -352,7 +357,7 @@ export function renderPage(
           <Body {...componentData}>
             {[
               frame.render({
-                componentData,
+                componentData: frameComponentData,
                 head: Head,
                 header,
                 beforeBody,

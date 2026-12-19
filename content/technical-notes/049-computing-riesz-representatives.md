@@ -1,0 +1,8 @@
+---
+created: 2026-04-30
+title: "Computing Riesz Representatives on Polynomial Spaces"
+aliases:
+  - 049 ; LinAlg ; Computing Riesz Representatives on Polynomial Spaces
+---
+![[technical-notes/attachments/049-computing-riesz-representatives.png]]
+![[technical-notes/attachments/049-computing-riesz-representatives-1.png]]

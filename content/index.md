@@ -2,27 +2,22 @@
 title: Gavin Xiong
 ---
 
-I am an undergraduate student studying **Joint Honours Mathematics and Computer Science at McGill University**. I am broadly interested in statistical machine learning and theoretical computer science, with a focus on building distribution-free inference systems that are both mathematically rigorous and computationally robust.
+I'm an undergraduate student studying **Joint Honours Mathematics and Computer Science at McGill University**.
 
-### **Core Interests**
+### Research
 
-- **Conformal Prediction & Selection:** Designing predictive inference methods with finite-sample error control, with a focus on candidate selection, False Discovery Rate (FDR) control, and post-selection validity.
-- **Distribution-Free Inference:** Investigating non-exchangeable settings, weighted conformal frameworks, and robust multiple testing under covariate shift.
-- **Statistical Machine Learning:** Exploring the interface between predictive hypothesis testing, e-values, and high-dimensional estimation.
+I'm an undergraduate research assistant with **Prof. Archer Yang (McGill/Mila)**, working on conformal selection: choosing promising candidates from large pools with finite-sample error guarantees. More broadly, I'm interested in distribution-free inference and statistical methods for scientific discovery.
 
-### **Research**
+My current project is diversity-aware conformal selection for drug discovery. Most selection methods control the false discovery rate of a shortlist but judge each candidate on its own, which is a problem in molecular screening, where a shortlist of near-identical compounds tends to fail together. I'm working on procedures that keep the shortlist diverse while still controlling risk, starting with an applied benchmark on drug-screening data.
 
-I am currently an undergraduate research assistant with **Prof. Archer Yang (McGill/Mila)**. My research centers on **conformal selection**—developing statistical frameworks that select promising candidates from large pools (e.g., in molecular discovery and high-stakes decision making) with rigorous, finite-sample False Discovery Rate (FDR) guarantees.
+Before this, I worked on weighted conformal selection under covariate shift, studying how the choice of balancing weights affects power and validity, using both simulations and a molecular benchmark. I presented this work as a poster at the McGill UCORE Undergraduate Research Symposium in September 2026.
 
-While standard conformal prediction provides valid marginal coverage on average across an entire population, it fails on selected shortlists due to selection bias (the "winner's curse"). My work explores constructing valid conformal p-values and e-values coupled with multiple testing procedures (such as the Benjamini-Hochberg procedure) to retain high statistical power without sacrificing finite-sample error bounds.
-
-Below, you will find a growing digital archive of my technical notes, algorithm implementations, and mathematical derivations.
+Below is a growing digital archive of my technical notes, algorithm implementations, and mathematical derivations.
 
 ---
 
-### **Selected Archives & Projects**
+### Selected Archives & Projects
 
 - [[talks|Talks]]
 - [[conformal-prediction/index|Conformal Prediction Notes]]
 - [[technical-notes/index|Technical Notes Archive]]
-- [[merge-hull-algorithm|Merge Hull Algorithm]]

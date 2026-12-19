@@ -1,7 +1,7 @@
 ---
-title: "Homogenous Defective First-order Linear System"
+title: "Homogeneous Defective First-order Linear System"
 aliases:
-  - 018 ; ODEs ; Homogenous Defective First-order Linear System
+  - 018 ; ODEs ; Homogeneous Defective First-order Linear System
 created: 2026-03-10
 ---
 >[!Proof]

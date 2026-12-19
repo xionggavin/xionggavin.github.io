@@ -59,6 +59,7 @@ export default (() => {
         )}
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script dangerouslySetInnerHTML={{ __html: "(function(){function closeBox(){var b=document.getElementById('img-lightbox');if(b)b.remove();document.body.style.overflow=''}function openBox(src){closeBox();var b=document.createElement('div');b.id='img-lightbox';b.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.88);overflow:auto;cursor:zoom-out;-webkit-overflow-scrolling:touch';var i=document.createElement('img');i.src=src;i.style.cssText='display:block;width:100%;max-width:1100px;height:auto;margin:0 auto;background:#fff';b.appendChild(i);b.addEventListener('click',closeBox);document.body.appendChild(b);document.body.style.overflow='hidden'}function tapToOpenImages(){closeBox();document.querySelectorAll('article img').forEach(function(img){if(img.dataset.tapOpen||img.closest('a'))return;img.dataset.tapOpen='1';img.style.cursor='zoom-in';img.addEventListener('click',function(){openBox(img.currentSrc||img.src)})})}document.addEventListener('keydown',function(e){if(e.key==='Escape')closeBox()});document.addEventListener('nav',tapToOpenImages);document.addEventListener('DOMContentLoaded',tapToOpenImages)})();" }} />
         <meta name="robots" content="noindex, nofollow" />
 
         <meta name="og:site_name" content={cfg.pageTitle}></meta>

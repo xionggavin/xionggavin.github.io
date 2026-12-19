@@ -1,0 +1,7 @@
+---
+created: 2026-04-30
+title: "Riesz Representation Theorem and Dual Space Isomorphisms"
+aliases:
+  - 048 ; LinAlg ; Riesz Representation Theorem and Dual Space Isomorphisms
+---
+![[technical-notes/attachments/048-riesz-representation-isomorphism.png]]

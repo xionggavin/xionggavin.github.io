@@ -52,7 +52,7 @@ A score is **positively-oriented** if higher values imply a better match (common
 
 We invert the operator and threshold for the positive case:
 $$
-\hat{C}_n(x) = \left\{ y : V(x,y) \ge Y_{(\lfloor \alpha(n_2 + 1) \rfloor)} \right\}
+\hat{C}_n(x) = \left\{ y : V(x,y) \ge R_{(\lfloor \alpha(n_2 + 1) \rfloor)} \right\}
 $$
 ![Positive Orientation Sorting Framework](conformal-prediction/attachments/02-split-conformal-prediction-proof.png)
 
@@ -68,7 +68,7 @@ $$
 $$
 3. **The Empirical Counting Formulation**
 $$
-\hat{C}_n(x) = \left\{ y : \frac{1}{n_2} \sum_{i \in D_2} \mathbf{1}\{R_i < V(x,y)\} \le \frac{\lceil (1 - \alpha)(n_2 + 1) \rceil}{n_2} \right\}
+\hat{C}_n(x) = \left\{ y : \frac{1}{n_2} \sum_{i \in D_2} \mathbf{1}\{R_i < V(x,y)\} < \frac{\lceil (1 - \alpha)(n_2 + 1) \rceil}{n_2} \right\}
 $$
 ![ECDF and Generalized Inverse Derivation](conformal-prediction/attachments/02-split-conformal-prediction-proof-1.png)
 ![Mapping Counting Measures back to Order Statistics](conformal-prediction/attachments/02-split-conformal-prediction-proof-2.png)

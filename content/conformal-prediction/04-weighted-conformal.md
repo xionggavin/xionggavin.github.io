@@ -4,7 +4,7 @@ aliases:
   - 04 ; Weighted Full and Split Conformal Prediction
 created: 2026-06-14
 ---
-For conformal prediction, the guarantee of marginal coverage relies strictly on the assumption that the data is exchangeable, which does not hold in real-world conditions; this is called the covariate shift problem.
+For conformal prediction, the guarantee of marginal coverage relies strictly on the assumption that the data is exchangeable, which often does not hold in real-world conditions; a common way it fails is covariate shift.
 
 ### Covariate Shift 
 Covariate shift occurs when the marginal distribution of the features changes between the training and test sets, while the conditional distribution of the response given the features remains invariant. Mathematically, this looks like:

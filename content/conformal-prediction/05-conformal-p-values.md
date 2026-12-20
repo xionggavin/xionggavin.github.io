@@ -6,7 +6,7 @@ aliases:
 ---
 In real-world conditions, an analyst is not looking for a confidence interval for every single candidate but rather a shortlist of candidates from a large pool; individuals of this pool possess unobserved true outcomes $Y$ that exceed a threshold $c$.
 
-Scenarios where false positives are very costly such as drug discovery or financial fraud,  ensuring the **False Discovery Rate (FDR)** $(\frac{\text{False Positives}}{\text{False Positives + True Positives}})$ is controlled becomes very important.
+Scenarios where false positives are very costly such as drug discovery or financial fraud,  ensuring the **False Discovery Rate (FDR)** $\left(\mathbb{E}\left[\frac{\text{False Positives}}{\text{False Positives + True Positives}}\right]\right)$ is controlled becomes very important.
 
 Naively, one might use conformal prediction to select based on $\hat{C}_{1-\alpha}(X)={1}$. However this is an issue as marginal coverage only guarantees the average across the entire dataset not within our shortlist. 
 
@@ -33,7 +33,7 @@ $U_j$ is a random draw from a uniform distribution between 0 and 1 ($U_j \sim \t
 Now to resolve the problem of not knowing $Y_{n+j}$, we need to use **monotone** nonconformity score functions.
 
 *Define.*
-A nonconformity score $V(\cdot,\cdot): \mathcal{X} \times \mathcal{Y} \to \mathbb{R}$ is monotone if $V(x,y) \le V(x,y')$ holds for any $x \in \mathcal{X}$ and any $y,y' \in \mathcal{Y}$ obeying $y \le y'$.
+A nonconformity score $V(\cdot,\cdot): \mathcal{X} \times \mathcal{Y} \to \mathbb{R}$ is monotone if $V(x,y) \le V(x,y')$ holds for any $x \in \mathcal{X}$ and any $y,y' \in \mathcal{Y}$ obeying $y \le y'$. Note that the absolute residual above is not monotone, whereas the signed residual $V(x,y)=y-\hat{\mu}(x)$ is.
 
 ![[conformal-prediction/attachments/05-conformal-p-values-1.png]]
 

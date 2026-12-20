@@ -1,6 +1,7 @@
 ---
-title: The Convex Hull Problem
-aliases: 101 ; Algorithms ; The Convex Hull Problem
+title: "MergeHull: Divide-and-Conquer Convex Hull"
+aliases:
+  - "101 ; Algorithms ; MergeHull: Divide-and-Conquer Convex Hull"
 created: 2026-01-17
 ---
 Pre-sorting makes the algorithm substantially easier to design, however it makes the worst case $O(n \log n)$ as well, while in the MergeHull algorithm below it may frequently be much faster as it prunes many points.

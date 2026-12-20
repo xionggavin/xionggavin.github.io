@@ -1,7 +1,7 @@
 ---
-title: "Upper Bounds on Red Nodes in a Red-Black tree"
+title: "Upper Bounds on Red Nodes in a Red-Black Tree"
 created: 2026-02-23
 aliases:
-  - 005 ; DSA ; Upper Bounds on Red Nodes in a Red-Black tree
+  - 005 ; DSA ; Upper Bounds on Red Nodes in a Red-Black Tree
 ---
 ![[technical-notes/attachments/05-red-black-tree-theory.png]]

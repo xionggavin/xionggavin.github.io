@@ -52,3 +52,10 @@ body[data-slug="index"] .content-meta {
   color: var(--darkgray);
   margin-top: 0.45rem;
 }
+
+// 4. Plain internal links: no highlighted pill background
+a.internal {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}

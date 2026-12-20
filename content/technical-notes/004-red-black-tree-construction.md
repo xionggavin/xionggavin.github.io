@@ -1,8 +1,8 @@
 ---
-title: "Linear-time RBT Construction from Sorted List"
+title: "Linear-Time Red-Black Tree Construction from Sorted List"
 created: 2026-02-16
 aliases:
-  - 004 ; DSA ; Linear-time RBT Construction from Sorted List
+  - 004 ; DSA ; Linear-Time Red-Black Tree Construction from Sorted List
 ---
 
 > [!ABSTRACT]

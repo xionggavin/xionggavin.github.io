@@ -3,7 +3,7 @@ title: The Convex Hull Problem
 aliases: 101 ; Algorithms ; The Convex Hull Problem
 created: 2026-01-17
 ---
-Pre-sorting makes designing the algorithm substantially easier to design however makes the worst case $O(\log n)$ as well while in the MergeHull algorithm below, it may frequently be much faster as it prunes many points.
+Pre-sorting makes the algorithm substantially easier to design, however it makes the worst case $O(n \log n)$ as well, while in the MergeHull algorithm below it may frequently be much faster as it prunes many points.
 
 ```lua
 Algorithm MergeHull(S):

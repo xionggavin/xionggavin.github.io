@@ -72,7 +72,3 @@ $$
 $$
 ![ECDF and Generalized Inverse Derivation](conformal-prediction/attachments/02-split-conformal-prediction-proof-1.png)
 ![Mapping Counting Measures back to Order Statistics](conformal-prediction/attachments/02-split-conformal-prediction-proof-2.png)
-
----
-**Current Status:** Formally proved the bijection between the ECDF, the empirical quantile function, and historical order statistics for split conformal prediction.
-**Next Objective:** It turns out that split conformal prediction is not good as it has a constant width across all data points which means it may undercover and overcover at the same time.

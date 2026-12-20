@@ -1,6 +1,6 @@
 ---
 title: Conformal Prediction Notes
-created: 2025-05-04
+created: 2026-05-04
 ---
 
 A series on the theoretical foundations of distribution-free uncertainty quantification and conformal selection.
@@ -10,4 +10,3 @@ A series on the theoretical foundations of distribution-free uncertainty quantif
 3. [[conformal-prediction/03-p-value-conformal-prediction|The P-Value Interpretation of Full Conformal Prediction]]
 4. [[conformal-prediction/04-weighted-conformal|Weighted Full and Split Conformal Prediction]]
 5. [[conformal-prediction/05-conformal-p-values|Conformal Selection: Conformal P-Values and Predictive Hypothesis Testing]]
-6. [[conformal-prediction/06-bh-procedure|Conformal Selection: Benjamini-Hochberg Procedure for False Discovery Rate Control]]

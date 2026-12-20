@@ -12,11 +12,11 @@ My current project is diversity-aware conformal selection for drug discovery. Mo
 
 Before this, I worked on weighted conformal selection under covariate shift, studying how the choice of balancing weights affects power and validity, using both simulations and a molecular benchmark. I presented this work as a poster at the McGill UCORE Undergraduate Research Symposium in September 2026.
 
-Below is a growing digital archive of my technical notes, algorithm implementations, and mathematical derivations.
+Below is a growing digital archive of my technical notes and mathematical derivations.
 
 ---
 
-### Selected Archives & Projects
+### Archives
 
 - [[talks|Talks]]
 - [[conformal-prediction/index|Conformal Prediction Notes]]

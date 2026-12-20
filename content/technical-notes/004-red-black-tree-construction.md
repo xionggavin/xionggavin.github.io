@@ -9,4 +9,4 @@ aliases:
 > A linear time algorithm that can construct a red-black tree from a sorted list.
 
 
-> ![[technical-notes/attachments/04-red-black-tree-construction.png]]
+![[technical-notes/attachments/04-red-black-tree-construction.png]]

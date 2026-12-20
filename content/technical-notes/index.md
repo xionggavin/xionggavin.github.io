@@ -4,7 +4,7 @@ modified: 2026-12-19
 title: Technical Notes
 ---
 
-A curated archive of 101 self-contained mathematical derivations, theorem proofs, and algorithmic designs.
+A curated archive of 114 self-contained mathematical derivations, theorem proofs, and algorithmic designs.
 
 [[#Linear Algebra & Matrix Theory|Linear Algebra]] · [[#Real Analysis|Real Analysis]] · [[#Ordinary Differential Equations|ODEs]] · [[#Algorithms & Data Structures|Algorithms]] · [[#Measure Theory|Measure Theory]] · [[#Probability|Probability]]
 
@@ -136,3 +136,16 @@ A curated archive of 101 self-contained mathematical derivations, theorem proofs
 - [[technical-notes/063-distribution-measure-probability-axioms|Verifying Probability Axioms for the Distribution of a Random Variable]]
 - [[technical-notes/064-hat-problem-expected-matches|Expected Number of Matches in the Hat Problem]]
 - [[technical-notes/065-mixed-random-variable-cdf-lotus|CDF and Expectation of a Mixed Random Variable via LOTUS]]
+- [[technical-notes/102-secretary-problem|The Secretary Problem: Optimal Stopping Strategy and 1/e Limit]]
+- [[technical-notes/103-binomial-parity-probability|Parity Probability of a Binomial Random Variable]]
+- [[technical-notes/104-poisson-factorial-moments|Factorial Moments and Third Moment of a Poisson Distribution]]
+- [[technical-notes/105-uniform-cdf-limit-distribution|Non-Existence of a Limit in Distribution for Discrete Uniform Random Variables]]
+- [[technical-notes/106-laplace-mgf-moments|Moment Generating Function and Moments of the Laplace Distribution]]
+- [[technical-notes/107-log-normal-pdf-moments|Probability Density Function and Moments of the Log-Normal Distribution]]
+- [[technical-notes/108-sine-uniform-transformation-pdf|Probability Density Function of sin(X) for a Uniform Random Variable]]
+- [[technical-notes/109-mixed-random-variable-mgf|Moment Generating Function of a Mixed Random Variable]]
+- [[technical-notes/110-joint-gaussian-marginals-independence|Joint Density Normalization, Marginals, and Non-Independence via Completing the Square]]
+- [[technical-notes/111-beta-gamma-algebra|Beta-Gamma Algebra via Change of Variables]]
+- [[technical-notes/112-distinct-die-faces-mean-variance|Mean and Variance of Distinct Outcomes in Four Fair Die Rolls]]
+- [[technical-notes/113-chi-squared-mean-variance-mgf|Mean, Variance, and Moment Generating Function of the Chi-Squared Distribution]]
+- [[technical-notes/114-exchangeability-latin-squares|Exchangeability Counterexample via Latin Squares and Support-Size-2 Characterization]]

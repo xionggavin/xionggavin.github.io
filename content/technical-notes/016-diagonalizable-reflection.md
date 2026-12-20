@@ -5,7 +5,8 @@ aliases:
 created: 2026-03-09
 ---
 >[!Proof]
-> It turns out there is an easier way rather then brute force computation.
+> It turns out there is an easier way rather than brute force computation.
 
-![[technical-notes/attachments/016-diagonalizable-reflection-01.png]]![[technical-notes/attachments/016-diagonalizable-reflection-02.png]]
+![[technical-notes/attachments/016-diagonalizable-reflection-01.png]]
+![[technical-notes/attachments/016-diagonalizable-reflection-02.png]]
 ![[technical-notes/attachments/016-diagonalizable-reflection-03.png]]
